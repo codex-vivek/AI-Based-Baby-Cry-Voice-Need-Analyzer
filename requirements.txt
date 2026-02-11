@@ -1,0 +1,10 @@
+streamlit
+librosa
+numpy
+scikit-learn
+matplotlib
+soundfile
+pandas
+plotly
+streamlit-mic-recorder
+imageio-ffmpeg
